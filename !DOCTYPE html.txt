@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Landing Page Prueba</title>
+</head>
+<body>
+    <h1>Mi primera Landing Page</h1>
+    <p>Página creada para la práctica de GitHub.</p>
+</body>
+</html>
